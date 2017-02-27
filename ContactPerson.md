@@ -1,4 +1,5 @@
 Класс предназначен для обработки данных из xls, xlsx документа. В нем содержится 10 полей:
+```java
 private String fromName;
 private String signedName;
 private String toName;
@@ -9,8 +10,9 @@ private String department;
 private String position;
 private String startDate;
 private String signedDate;
+```
 Добавлены методы getter(), setter():
-
+```java
     /**
  * @return
  */
@@ -150,3 +152,4 @@ public String getSignedDate() {
 public void setSignedDate(String signedDate) {
     this.signedDate = signedDate;
 }
+```
