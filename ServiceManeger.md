@@ -14,7 +14,7 @@ private ServiceManager(){
 }
 ```
 3 метода:
-
+```
     /**
  * @return
  */
@@ -31,3 +31,4 @@ public XlsxToDocxService getXlsxToDocxService(){
     public static ServiceManager getInstance(){
     return new ServiceManager();
 }
+```
