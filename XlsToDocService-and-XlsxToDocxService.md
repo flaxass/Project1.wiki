@@ -1,0 +1,1 @@
+Интерфейс описывает функционал для класса XlsToDocServiceImpl, XlsxToDocxServiceImpl.
