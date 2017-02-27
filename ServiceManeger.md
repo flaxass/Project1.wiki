@@ -6,12 +6,13 @@
 private XlsxToDocxService xlsxToDocxService;
 ```
 1 Конструктор:
-
+```
 private ServiceManager(){
     super();
     xlsToDocService = (XlsToDocService) ServiceFactory.createService(new XlsToDocServiceImpl());
     xlsxToDocxService = (XlsxToDocxService) ServiceFactory.createService(new XlsxToDocxServiceImpl());
 }
+```
 3 метода:
 
     /**
