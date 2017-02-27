@@ -1,9 +1,10 @@
 Класс для управления сервисом.
 
 Содержит 2 поля:
-
+```java
     private XlsToDocService xlsToDocService;
 private XlsxToDocxService xlsxToDocxService;
+```
 1 Конструктор:
 
 private ServiceManager(){
